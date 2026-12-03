@@ -1,0 +1,11 @@
+[x] Starting local process '/home/momoi/lab2a/challenges/pwn/linux/user-mode/stackoverflow/ret2shellcode/ret2shellcode-example/./ret2shellcode_rwx'
+[+] Starting local process '/home/momoi/lab2a/challenges/pwn/linux/user-mode/stackoverflow/ret2shellcode/ret2shellcode-example/./ret2shellcode_rwx': pid 991
+[x] Receiving all data
+[x] Receiving all data: 0B
+[x] Receiving all data: 36B
+[x] Receiving all data: 75B
+[*] Process '/home/momoi/lab2a/challenges/pwn/linux/user-mode/stackoverflow/ret2shellcode/ret2shellcode-example/./ret2shellcode_rwx' stopped with exit code 0 (pid 991)
+[+] Receiving all data: Done (75B)
+bye bye ~[+] PWNED by ret2shellcode
+uid=0(root) gid=0(root) groups=0(root)
+

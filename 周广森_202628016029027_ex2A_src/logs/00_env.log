@@ -1,0 +1,11 @@
+===== 环境信息 =====
+date: 2026-11-30 23:50:35 CST
+kernel: 6.18.58.1-microsoft-standard-WSL2
+distro: Ubuntu 22.04.4 LTS
+gcc: gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+gdb: GNU gdb (Ubuntu 12.1-0ubuntu1~22.04.2) 12.1
+python: Python 3.10.12
+pwntools: Version: 4.15.1
+libc(i386): GNU C Library (Ubuntu GLIBC 2.35-0ubuntu3.18) stable release version 2.35.
+libc(x86_64): GNU C Library (Ubuntu GLIBC 2.35-0ubuntu3.18) stable release version 2.35.
+ASLR(randomize_va_space): 0

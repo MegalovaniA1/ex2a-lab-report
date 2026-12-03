@@ -1,0 +1,11 @@
+[x] Starting local process '/home/momoi/lab2a/challenges/pwn/linux/user-mode/stackoverflow/ret2syscall/bamboofox-ret2syscall/./rop'
+[+] Starting local process '/home/momoi/lab2a/challenges/pwn/linux/user-mode/stackoverflow/ret2syscall/bamboofox-ret2syscall/./rop': pid 996
+[x] Receiving all data
+[x] Receiving all data: 0B
+[x] Receiving all data: 25B
+[x] Receiving all data: 64B
+[*] Process '/home/momoi/lab2a/challenges/pwn/linux/user-mode/stackoverflow/ret2syscall/bamboofox-ret2syscall/./rop' stopped with exit code 0 (pid 996)
+[+] Receiving all data: Done (64B)
+[+] PWNED by ret2syscall
+uid=0(root) gid=0(root) groups=0(root)
+

@@ -1,0 +1,2 @@
+ret_count=0 EXCEPTION EOFError()
+ret_count=1 success=True tail=b'ALIGN_TEST_1\n'

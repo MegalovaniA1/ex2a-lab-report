@@ -1,0 +1,11 @@
+[x] Starting local process '/home/momoi/lab2a/challenges/pwn/linux/user-mode/stackoverflow/ret2text/bamboofox-ret2text/./ret2text'
+[+] Starting local process '/home/momoi/lab2a/challenges/pwn/linux/user-mode/stackoverflow/ret2text/bamboofox-ret2text/./ret2text': pid 984
+[x] Receiving all data
+[x] Receiving all data: 0B
+[x] Receiving all data: 55B
+[x] Receiving all data: 94B
+[+] Receiving all data: Done (94B)
+[*] Process '/home/momoi/lab2a/challenges/pwn/linux/user-mode/stackoverflow/ret2text/bamboofox-ret2text/./ret2text' stopped with exit code -11 (SIGSEGV) (pid 984)
+Maybe I will tell you next time ![+] PWNED by ret2text
+uid=0(root) gid=0(root) groups=0(root)
+
